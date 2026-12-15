@@ -1,4 +1,4 @@
-# Fork-only: builds upstream master (19ea1e6, pins moonlight-common-rust 990f600 which
+# Fork-only: builds upstream master (145ed65, pins moonlight-common-rust 990f600 which
 # contains a746bbb, the pairing fix for upstream issue #201) into an amd64 image.
 # Not part of upstream; not for merging.
 name: Build master image
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 env:
-  SOURCE_SHA: "19ea1e6"
+  SOURCE_SHA: "145ed65"
 
 jobs:
   build-binary:
